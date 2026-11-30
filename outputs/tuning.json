@@ -1,0 +1,21 @@
+{
+  "logreg": {
+    "cv_pr_auc": 0.4788,
+    "params": {
+      "clf__C": 5.67301,
+      "clf__penalty": "l2"
+    }
+  },
+  "xgboost": {
+    "cv_pr_auc": 0.7062,
+    "params": {
+      "clf__colsample_bytree": 0.70318,
+      "clf__learning_rate": 0.03403,
+      "clf__max_depth": 4,
+      "clf__min_child_weight": 3,
+      "clf__n_estimators": 212,
+      "clf__reg_lambda": 0.19811,
+      "clf__subsample": 0.9196
+    }
+  }
+}
